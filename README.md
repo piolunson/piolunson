@@ -1,65 +1,27 @@
-# 👋 Hi, I'm piolunson
+# Hi, I'm piolunson 👋
 
-## 🚀 About Me
-- 💻 I like building tools and experimenting with code
-- 🧠 Always learning: Python, web dev, embedded systems & Linux
-- 🐶 I *loooove* border collies
-- 🐾 I want more animals 😄
+I build tools: Minecraft mods, desktop apps, web apps and low-level experiments.
 
----
+## Featured projects
 
-## 🌐 Website
-👉 [main.piolunson.download](https://main.piolunson.download/)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [mcjolt](https://github.com/piolunson/mcjolt) | CLI and JVMTI agent for Minecraft mods: inspect JARs, remap namespaces (Tiny v2), attach an agent to a running JVM | Rust |
+| [prism](https://github.com/piolunson/prism) | Frosted-glass desktop toolbox with 24 local tools, shipped as a portable Windows exe | Python, PySide6, QML |
+| [ManasluFlux](https://github.com/piolunson/manasluflux) | Meteor Client addon for Fabric with custom modules, commands and HUD | Java |
+| [skid-addon](https://github.com/piolunson/skid-addon) | All-in-one Meteor Client addon for Minecraft 1.21.11 | Java |
+| [Atelier](https://github.com/piolunson/Atelier) | Photo delivery app for photographers | TypeScript |
+| [koolti-tool](https://github.com/piolunson/koolti-tool) | Security and network toolkit for the terminal | Python |
+| [tupper](https://github.com/piolunson/tupper) | Offline Windows app for Tupper's self-referential formula | Python |
 
----
+## Small web apps
 
-## 🔧 Projects I'm Working On
+[daily-apps](https://piolunson.github.io/daily-apps/) is my index of small everyday web apps (in Polish).
 
-### 🛠️ Koolti Tool
-Advanced Python security/network toolkit (2.5k+ lines of code) available on GitHub
-> Constantly improving and adding features
+## Tech
 
-### 🚀 Pio Launcher
-Custom Python GUI game/utility launcher you can download from my website
+Rust · Python · Java · TypeScript · HTML/CSS/JS · Arduino/C++ · Linux (Arch)
 
-### ⛏️ ManasluFlux
-Meteor Client addon for Minecraft (Fabric) with custom modules, commands and HUD
+## Off the keyboard
 
-### 📟 Embedded & Low-level
-- **doogogodoog** – all-in-one firmware for M5Stack Cardputer
-- **MASLOSTACK OS** – ESP32 OS with a TFT display
-- **Lumo Kernel** – bare-metal x86 kernel with a shell
-
----
-
-## 💻 Tech Stack
-- 🐍 Python
-- 🌐 HTML / CSS / JS
-- ⚙️ Arduino / C++
-- ☕ Java (Minecraft mods)
-- 🐧 Linux (Arch)
-
----
-
-## 📊 GitHub Stats
-
-
-![Stats](https://github-readme-stats.vercel.app/api?username=piolunson&show_icons=true&theme=tokyonight)
-
-
-
----
-
-## ⚡ Fun Fact
-I can spend hours coding… or watching border collies 🐶
-
----
-
-## 👀 Future Plans
-- 🔥 Bigger and better tools
-- 📱 Maybe mobile apps
-- 🤖 More automation projects
-
----
-
-⭐ *Thanks for visiting my profile!*
+I *loooove* border collies 🐶
